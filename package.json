@@ -1,0 +1,43 @@
+{
+  "name": "okstays",
+  "version": "1.0.0",
+  "description": "Hotels ranked by comfort from what guests report: search, compare and plan trips from the command line or any AI agent. No account, no key.",
+  "type": "module",
+  "bin": {
+    "okstays": "skills/okstays/scripts/okstays.mjs"
+  },
+  "files": [
+    "skills/okstays",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  },
+  "keywords": [
+    "hotels",
+    "travel",
+    "hotel-search",
+    "quiet-hotels",
+    "trip-planning",
+    "agent-skill",
+    "agent-skills",
+    "claude-code",
+    "mcp",
+    "cli"
+  ],
+  "homepage": "https://okstays.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/okstays/okstays-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/okstays/okstays-skill/issues",
+    "email": "hello@okstays.com"
+  },
+  "author": "OKstays <hello@okstays.com>",
+  "license": "MIT"
+}

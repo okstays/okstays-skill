@@ -1,0 +1,4 @@
+# Optional, NOT VERIFIED against the current Codex release: the OKstays MCP server in ~/.codex/config.toml.
+# Check https://github.com/openai/codex docs for remote (streamable HTTP) MCP servers before publishing this.
+[mcp_servers.okstays]
+url = "https://okstays.com/api/mcp"

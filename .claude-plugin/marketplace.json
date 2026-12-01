@@ -1,0 +1,19 @@
+{
+  "name": "okstays",
+  "owner": {
+    "name": "OKstays",
+    "email": "hello@okstays.com"
+  },
+  "metadata": {
+    "description": "OKstays for Claude Code: hotels ranked by comfort from what guests report."
+  },
+  "plugins": [
+    {
+      "name": "okstays",
+      "source": "./",
+      "description": "Find places to stay where guests sleep well: search, compare and trip plans with links to each place's OKstays page.",
+      "version": "1.0.0",
+      "category": "travel"
+    }
+  ]
+}
