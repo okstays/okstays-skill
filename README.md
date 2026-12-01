@@ -93,8 +93,9 @@ Exit codes: 0 done, 1 wrong usage, 2 not covered or bad input, 3 rate limit, 4 n
 
 ## Use it from an agent
 
-- **Claude Code:** `/plugin marketplace add okstays/okstays-skill`, then `/plugin install okstays@okstays` (the skill
-  and the MCP server). Or copy `skills/okstays` into `~/.claude/skills/`.
+- **Claude Code:** `/plugin marketplace add okstays/okstays-skill`, then `/plugin install okstays@okstays`. The plugin
+  lives in `plugin/`: the OKstays MCP server plus a skill that uses its tools. Or copy `skills/okstays` (the CLI version)
+  into `~/.claude/skills/`.
 - **Claude (web and desktop):** use the OKstays connector from [Claude's directory](https://claude.ai/directory/connectors/okstays);
   the skill is for agents that run commands on your machine.
 - **OpenClaw, Hermes and other Agent Skills hosts:** copy the `skills/okstays` folder into the agent's skills folder.

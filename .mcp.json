@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "okstays": {
-      "type": "http",
-      "url": "https://okstays.com/api/mcp"
-    }
-  }
-}
