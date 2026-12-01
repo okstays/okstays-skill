@@ -12,7 +12,7 @@
       "name": "okstays",
       "source": "./",
       "description": "Find places to stay where guests sleep well: search, compare and trip plans with links to each place's OKstays page.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "travel"
     }
   ]

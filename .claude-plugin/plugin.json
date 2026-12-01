@@ -2,7 +2,7 @@
   "name": "okstays",
   "displayName": "OKstays",
   "description": "Hotels ranked by comfort from what guests report: quiet nights, soundproofing, comfy beds, working AC. A skill with a no-install CLI, plus the OKstays MCP server.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "OKstays",
     "email": "hello@okstays.com",

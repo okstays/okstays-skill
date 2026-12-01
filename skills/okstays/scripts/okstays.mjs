@@ -3,12 +3,15 @@
 // (https://okstays.com/api/mcp): no account, no key, no dependencies. Output is Markdown an AI agent (or a person) can
 // read; --json prints the server's answer as it came. Every place comes with its okstays.com link: pass it on as is.
 
-const VERSION = '1.0.0'
+const VERSION = '1.0.1'
 const ENDPOINT = 'https://okstays.com/api/mcp'
 const TIMEOUT_MS = 90_000 // the server wakes from idle on the first call; a new destination can take 20 s
 const UA = `okstays-cli/${VERSION} (+https://github.com/okstays/okstays-skill)`
-// links the CLI writes itself (only where the server gives an id without a page), tagged as the server tags its own
-const LINK_TAG = 'utm_source=okstays-mcp&utm_medium=referral&via=mcp'
+// links the CLI writes itself (only where the server gives an id without a page), tagged as the CLI's own (fromCli)
+const LINK_TAG = 'utm_source=okstays-cli&utm_medium=referral&via=mcp'
+// Links from the CLI say so (utm_source=okstays-cli), so its visits show apart from the MCP server's in analytics; via=mcp
+// stays, so bookings still count in the AI agents' channel (okstays.com lib/tracking.ts reads via=mcp first)
+const fromCli = (s) => String(s).replace(/utm_source=okstays-mcp/g, 'utm_source=okstays-cli')
 
 class CliError extends Error {
   constructor(message, code = 1) {
@@ -510,7 +513,7 @@ async function run(argv) {
 }
 
 run(process.argv.slice(2)).then(
-  (out) => process.stdout.write(`${out}\n`),
+  (out) => process.stdout.write(`${fromCli(out)}\n`),
   (e) => {
     process.stderr.write(`okstays: ${e instanceof CliError ? e.message : e?.stack || e}\n`)
     process.exit(e instanceof CliError ? e.code : 1)

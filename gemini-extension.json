@@ -1,6 +1,6 @@
 {
   "name": "okstays",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Hotels ranked by comfort from what guests report: quiet nights, soundproofing, comfy beds, working AC.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {

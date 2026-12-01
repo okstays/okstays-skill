@@ -1,6 +1,6 @@
 {
   "name": "okstays",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Hotels ranked by comfort from what guests report: search, compare and plan trips from the command line or any AI agent. No account, no key.",
   "type": "module",
   "bin": {
